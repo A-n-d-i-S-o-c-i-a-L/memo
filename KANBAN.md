@@ -1,5 +1,5 @@
 # KANBAN BOARD — XIBALBA Mission Control
-> Auto-maintained. Last updated: 2026-11-20
+> Auto-maintained. Last updated: 2026-12-11
 
 ## 🔵 BACKLOG
 - Create premium skill packs for HermesHub
